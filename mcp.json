@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "errand": {
+      "url": "https://errand.be/api/mcp",
+      "headers": { "Authorization": "Bearer ${ERRAND_API_KEY}" }
+    }
+  }
+}

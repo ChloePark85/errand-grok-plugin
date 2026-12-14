@@ -1,0 +1,21 @@
+{
+  "name": "errand",
+  "description": "Send a real person to a place in Seoul to check something and bring back verified photos: queue length, opening status, shelf stock, menus, notices.",
+  "version": "1.0.0",
+  "author": { "name": "Errand", "email": "support@errand.be" },
+  "homepage": "https://errand.be",
+  "repository": "https://github.com/ChloePark85/errand-grok-plugin",
+  "license": "MIT",
+  "keywords": ["errand", "real-world", "human-in-the-loop", "seoul", "verification", "mcp"],
+  "logo": "assets/logo.png",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "ERRAND_API_KEY": {
+        "type": "string",
+        "description": "Your Errand API key (starts with er_live_). Create one at https://errand.be/dashboard."
+      }
+    },
+    "required": ["ERRAND_API_KEY"]
+  }
+}
